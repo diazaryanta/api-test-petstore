@@ -7,7 +7,9 @@ def responseDelete = WS.sendRequest(findTestObject('Petstore/delete-user'))
 WS.verifyResponseStatusCode(responseDelete, 200)
 
 WS.verifyElementPropertyValue(responseDelete, 'code', 200)
+
 WS.verifyElementPropertyValue(responseDelete, 'type', 'unknown')
+
 WS.verifyElementPropertyValue(responseDelete, 'message', 'mbg')
 
 WebUI.delay(2)
@@ -15,3 +17,4 @@ WebUI.delay(2)
 def responseGet = WS.sendRequest(findTestObject('Petstore/get-user-mbg'))
 
 WS.verifyResponseStatusCode(responseGet, 404)
+

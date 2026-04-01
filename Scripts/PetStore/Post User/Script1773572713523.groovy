@@ -6,10 +6,12 @@ import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 def response = WS.sendRequest(findTestObject('Petstore/Post-User'))
 
 // 2. Assertion Status Code
-//
 WS.verifyResponseStatusCode(response, 200)
 
 // 3. Assertion Body Property
 WS.verifyElementPropertyValue(response, 'code', 200)
+
 WS.verifyElementPropertyValue(response, 'type', 'unknown')
+
 WS.verifyElementPropertyValue(response, 'message', '1')
+
